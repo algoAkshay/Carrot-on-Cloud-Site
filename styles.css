@@ -1,4 +1,30 @@
 :root {
+  color-scheme: dark;
+  --bg: #0f141b;
+  --bg-subtle: #161c24;
+  --bg-row-alt: #131820;
+  --border: #28313d;
+  --border-strong: #394556;
+  --ink: #e8edf2;
+  --ink-muted: #9ba7b4;
+  --primary-bg: #1d4ed8;
+  --primary-hover: #1e40af;
+  --header-btn-bg: #e8edf2;
+  --header-btn-ink: #0f141b;
+  --header-btn-hover: #cfd8e3;
+  --carrot-tint: rgba(74, 222, 128, 0.06);
+  /* Codeforces rating colors tuned for >= 4.5:1 contrast on dark backgrounds */
+  --cf-grey: #9ca3af;
+  --cf-green: #4ade80;
+  --cf-cyan: #2dd4bf;
+  --cf-blue: #60a5fa;
+  --cf-violet: #e879f9;
+  --cf-orange: #fb923c;
+  --cf-red: #f87171;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
   --bg: #ffffff;
   --bg-subtle: #f7f8fa;
   --bg-row-alt: #f9fafb;
@@ -6,6 +32,12 @@
   --border-strong: #b8c2cc;
   --ink: #111318;
   --ink-muted: #4b5563;
+  --primary-bg: #0033cc;
+  --primary-hover: #002699;
+  --header-btn-bg: #111318;
+  --header-btn-ink: #ffffff;
+  --header-btn-hover: #272b35;
+  --carrot-tint: rgba(0, 112, 0, 0.035);
   /* Codeforces rating colors tuned for >= 4.5:1 contrast on light backgrounds */
   --cf-grey: #595959;
   --cf-green: #007000;
@@ -106,8 +138,8 @@ summary:focus-visible {
   position: absolute;
   left: -9999px;
   top: 0;
-  background: var(--ink);
-  color: #ffffff;
+  background: var(--header-btn-bg);
+  color: var(--header-btn-ink);
   padding: 0.5rem 0.9rem;
   z-index: 100;
 }
@@ -180,16 +212,16 @@ summary:focus-visible {
 }
 
 .btn-primary {
-  background: var(--cf-blue);
+  background: var(--primary-bg);
   color: #ffffff;
-  border: 1px solid var(--cf-blue);
+  border: 1px solid var(--primary-bg);
   padding: 0.68rem 1.15rem;
   font-size: 0.96875rem;
 }
 
 .btn-primary:hover {
-  background: #002699;
-  border-color: #002699;
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
 }
 
 .btn-secondary {
@@ -204,16 +236,22 @@ summary:focus-visible {
   background: var(--bg-subtle);
 }
 
+.theme-toggle {
+  padding: 0.34rem 0.7rem;
+  font-size: 0.84375rem;
+}
+
 .btn-header {
-  background: var(--ink);
-  color: #ffffff;
-  border: 1px solid var(--ink);
+  background: var(--header-btn-bg);
+  color: var(--header-btn-ink);
+  border: 1px solid var(--header-btn-bg);
   padding: 0.36rem 0.75rem;
   font-size: 0.875rem;
 }
 
 .btn-header:hover {
-  background: #272b35;
+  background: var(--header-btn-hover);
+  border-color: var(--header-btn-hover);
 }
 
 /* Header */
@@ -225,11 +263,12 @@ summary:focus-visible {
 .header-inner {
   min-height: 54px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding-top: 0.5rem;
-  padding-bottom: 0.5rem;
+  gap: 0.5rem 1rem;
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
 }
 
 .brand {
@@ -239,6 +278,7 @@ summary:focus-visible {
   text-decoration: none;
   color: var(--ink);
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .brand-mark {
@@ -421,7 +461,7 @@ thead th {
 
 /* One animated moment: Performance and Delta columns appear once on load */
 .col-carrot {
-  background: rgba(0, 112, 0, 0.035);
+  background: var(--carrot-tint);
 }
 
 .hero-table.is-animating .col-carrot {
@@ -825,6 +865,49 @@ thead th {
   max-width: 100%;
   height: auto;
   margin: 0 auto;
+}
+
+.svg-box {
+  fill: var(--bg);
+  stroke: var(--border-strong);
+}
+
+.svg-box-server {
+  fill: var(--bg-subtle);
+  stroke: var(--ink);
+}
+
+.svg-title {
+  fill: var(--ink);
+}
+
+.svg-sub {
+  fill: var(--ink-muted);
+}
+
+.svg-line-req {
+  stroke: var(--cf-blue);
+}
+
+.svg-arrow-req {
+  fill: var(--cf-blue);
+}
+
+.svg-line-res {
+  stroke: var(--cf-green);
+}
+
+.svg-arrow-res,
+.svg-text-res {
+  fill: var(--cf-green);
+}
+
+.svg-line-cf {
+  stroke: var(--ink-muted);
+}
+
+.svg-arrow-cf {
+  fill: var(--ink-muted);
 }
 
 .benchmarks-block {

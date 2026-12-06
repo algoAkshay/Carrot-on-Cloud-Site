@@ -127,6 +127,45 @@ function initHeroAnimation() {
   });
 }
 
+function applyTheme(theme) {
+  const next = theme === "light" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+
+  const toggle = document.querySelector(".js-theme-toggle");
+  if (toggle) {
+    if (next === "dark") {
+      toggle.textContent = "Light mode";
+      toggle.setAttribute("aria-label", "Switch to light mode");
+    } else {
+      toggle.textContent = "Dark mode";
+      toggle.setAttribute("aria-label", "Switch to dark mode");
+    }
+  }
+}
+
+function initThemeToggle() {
+  let initial = "dark";
+  try {
+    if (localStorage.getItem("carrot-theme") === "light") {
+      initial = "light";
+    }
+  } catch {}
+  applyTheme(initial);
+
+  const toggle = document.querySelector(".js-theme-toggle");
+  if (!toggle) return;
+
+  toggle.addEventListener("click", () => {
+    const current = document.documentElement.dataset.theme === "light" ? "light" : "dark";
+    const next = current === "dark" ? "light" : "dark";
+    applyTheme(next);
+    try {
+      localStorage.setItem("carrot-theme", next);
+    } catch {}
+  });
+}
+
+initThemeToggle();
 bindDownloadLinks();
 bindCopyButtons();
 updateMobileExperience();

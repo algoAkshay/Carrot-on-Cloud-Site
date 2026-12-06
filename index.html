@@ -219,11 +219,17 @@
             <div class="step-visual" aria-hidden="true">
               <div class="vis-box vis-unzip">
                 <span class="vis-zip">carrot-on-cloud-extension.zip</span>
-                <span class="vis-arrow">-&gt;</span>
+                <span class="vis-arrow">
+                  <svg viewBox="0 0 16 16" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="8" y1="2" x2="8" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <polyline points="4.5,9 8,13 11.5,9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
                 <span class="vis-folder-tree">
-                  <span class="vis-folder-name">frontend/</span>
+                  <span class="vis-folder-name">carrot-on-cloud-extension/</span>
                   <span class="vis-manifest">manifest.json</span>
                 </span>
+                <span class="vis-note">(the folder name may differ)</span>
               </div>
             </div>
           </li>
@@ -278,9 +284,10 @@
             <div class="step-visual" aria-hidden="true">
               <div class="vis-box vis-load">
                 <span class="vis-ui-btn">Load unpacked</span>
-                <span class="vis-picker">
-                  <span class="vis-picker-row vis-picker-ok">[folder] frontend/ &lt;- manifest.json here</span>
-                </span>
+                <div class="vis-folder-tree">
+                  <span class="vis-folder-name">carrot-on-cloud-extension/</span>
+                  <span class="vis-manifest">manifest.json</span>
+                </div>
               </div>
             </div>
           </li>
@@ -296,15 +303,16 @@
             </div>
             <div class="step-visual" aria-hidden="true">
               <div class="vis-box vis-mini-table">
+                <div class="vis-mini-label">Example</div>
                 <div class="vis-row vis-row-head">
                   <span>Who</span>
                   <span>Performance</span>
                   <span>Delta</span>
                 </div>
                 <div class="vis-row">
-                  <span>_beryl_</span>
-                  <span class="cf-cyan strong">1510</span>
-                  <span class="delta-pos">+42</span>
+                  <span class="cf-red strong">user_a</span>
+                  <span class="cf-red strong">2712</span>
+                  <span class="delta-pos">+118</span>
                 </div>
               </div>
             </div>

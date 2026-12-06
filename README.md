@@ -22,3 +22,10 @@ const DOWNLOAD_URL =
 ```
 
 Update that constant in `script.js` to point to a different release archive.
+
+## Deploy on Cloudflare Pages
+
+- **Framework preset:** None
+- **Build command:** *(leave empty)*
+- **Build output directory:** `/` *(the repo root)*
+- **Production branch:** `main`

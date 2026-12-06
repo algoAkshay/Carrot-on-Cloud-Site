@@ -666,9 +666,14 @@ thead th {
 }
 
 .vis-arrow {
+  display: flex;
   color: var(--ink-muted);
+  padding-left: 0.45rem;
+}
+
+.vis-note {
   font-size: 0.75rem;
-  padding-left: 0.25rem;
+  color: var(--ink-muted);
 }
 
 .vis-folder-tree {
@@ -781,6 +786,15 @@ thead th {
   padding: 0;
   overflow: hidden;
   background: var(--bg);
+}
+
+.vis-mini-label {
+  padding: 0.24rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
 }
 
 .vis-row {

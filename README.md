@@ -1,6 +1,6 @@
 # Carrot on Cloud Site
 
-Static website and install guide for the Carrot on Cloud Chrome extension (`v1.1.0`).
+Static website and install guide for the Carrot on Cloud Chrome extension (`v1.1.1`).
 
 ## Local Preview
 

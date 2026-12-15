@@ -1,10 +1,17 @@
-// Single source of truth for the extension zip download URL.
+// Single source of truth for the Chrome Web Store and fallback zip URLs.
+const CHROME_WEB_STORE_URL =
+  "https://chromewebstore.google.com/detail/carrot-on-cloud/glkembmpddpfbaologfmlbkebjcnakmf";
 const DOWNLOAD_URL =
   "https://github.com/algoAkshay/Carrot-on-Cloud/releases/latest/download/carrot-on-cloud-extension.zip";
 
 function bindDownloadLinks() {
-  const links = document.querySelectorAll(".js-download-link");
-  for (const link of links) {
+  const storeLinks = document.querySelectorAll(".js-store-link");
+  for (const link of storeLinks) {
+    link.setAttribute("href", CHROME_WEB_STORE_URL);
+  }
+
+  const downloadLinks = document.querySelectorAll(".js-download-link");
+  for (const link of downloadLinks) {
     link.setAttribute("href", DOWNLOAD_URL);
   }
 }

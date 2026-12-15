@@ -44,7 +44,7 @@
       <nav class="header-nav" aria-label="Primary">
         <a class="text-link" href="https://github.com/algoAkshay/Carrot-on-Cloud" target="_blank" rel="noopener noreferrer">GitHub</a>
         <button type="button" class="btn-secondary theme-toggle js-theme-toggle" aria-label="Switch to light mode">Light mode</button>
-        <a class="btn-header desktop-only-action js-download-link" href="https://github.com/algoAkshay/Carrot-on-Cloud/releases/latest/download/carrot-on-cloud-extension.zip">Download</a>
+        <a class="btn-header desktop-only-action js-store-link" href="https://chromewebstore.google.com/detail/carrot-on-cloud/glkembmpddpfbaologfmlbkebjcnakmf" target="_blank" rel="noopener noreferrer">Add to Chrome</a>
         <div class="mobile-only-action" hidden>
           <button type="button" class="btn-header js-copy-page-url">Send this page to my computer</button>
         </div>
@@ -60,7 +60,7 @@
           <p class="hero-lead">Carrot on Cloud adds predicted Performance, Delta, Percentile, and Next Title columns, calculated once on a server so your browser doesn't have to.</p>
           <div class="hero-actions">
             <div class="desktop-only-action hero-desktop-actions">
-              <a class="btn-primary js-download-link" href="https://github.com/algoAkshay/Carrot-on-Cloud/releases/latest/download/carrot-on-cloud-extension.zip">Download the extension (v1.2.2 .zip)</a>
+              <a class="btn-primary js-store-link" href="https://chromewebstore.google.com/detail/carrot-on-cloud/glkembmpddpfbaologfmlbkebjcnakmf" target="_blank" rel="noopener noreferrer">Add to Chrome — Chrome Web Store</a>
               <a class="text-link" href="#install">How to install</a>
             </div>
             <div class="mobile-only-action hero-mobile-actions" hidden>
@@ -186,20 +186,17 @@
     <section class="install-section" id="install" aria-labelledby="install-heading">
       <div class="container">
         <div class="section-head">
-          <h2 id="install-heading">Install in about 2 minutes</h2>
-          <p class="section-intro">Carrot on Cloud installs as an unpacked extension in desktop Chrome.</p>
+          <h2 id="install-heading">Install in seconds</h2>
+          <p class="section-intro">Carrot on Cloud installs directly from the Chrome Web Store in desktop Chrome.</p>
         </div>
 
-        <div class="standings-progress" aria-label="Five installation steps shown as solved contest problems A through E">
+        <div class="standings-progress" aria-label="Two installation steps shown as solved contest problems A and B">
           <table class="progress-table">
             <thead>
               <tr>
                 <th scope="col">Step</th>
                 <th scope="col" class="num">A</th>
                 <th scope="col" class="num">B</th>
-                <th scope="col" class="num">C</th>
-                <th scope="col" class="num">D</th>
-                <th scope="col" class="num">E</th>
               </tr>
             </thead>
             <tbody>
@@ -207,9 +204,6 @@
                 <th scope="row" class="progress-who">Install check</th>
                 <td class="num cell-ac">+<span class="cell-time">00:00</span></td>
                 <td class="num cell-ac">+<span class="cell-time">00:01</span></td>
-                <td class="num cell-ac">+<span class="cell-time">00:01</span></td>
-                <td class="num cell-ac">+<span class="cell-time">00:02</span></td>
-                <td class="num cell-ac">+<span class="cell-time">00:02</span></td>
               </tr>
             </tbody>
           </table>
@@ -222,26 +216,19 @@
               <span class="step-prob">A <span class="cell-ac">+</span></span>
             </div>
             <div class="step-body">
-              <h3>Download and unzip</h3>
-              <p>Download the .zip and unzip it. You will get a folder with <code>manifest.json</code> inside.</p>
+              <h3>Add from the Chrome Web Store</h3>
+              <p>Open Carrot on Cloud in the Chrome Web Store and click <strong>Add to Chrome</strong>.</p>
               <div class="step-action">
-                <a class="text-link desktop-only-action js-download-link" href="https://github.com/algoAkshay/Carrot-on-Cloud/releases/latest/download/carrot-on-cloud-extension.zip">Download carrot-on-cloud-extension.zip (v1.2.2)</a>
+                <a class="text-link js-store-link" href="https://chromewebstore.google.com/detail/carrot-on-cloud/glkembmpddpfbaologfmlbkebjcnakmf" target="_blank" rel="noopener noreferrer">Open in Chrome Web Store (v1.2.2)</a>
               </div>
             </div>
             <div class="step-visual" aria-hidden="true">
-              <div class="vis-box vis-unzip">
-                <span class="vis-zip">carrot-on-cloud-extension.zip</span>
-                <span class="vis-arrow">
-                  <svg viewBox="0 0 16 16" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <line x1="8" y1="2" x2="8" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                    <polyline points="4.5,9 8,13 11.5,9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </span>
-                <span class="vis-folder-tree">
-                  <span class="vis-folder-name">carrot-on-cloud-extension/</span>
-                  <span class="vis-manifest">manifest.json</span>
-                </span>
-                <span class="vis-note">(the folder name may differ)</span>
+              <div class="vis-box vis-load">
+                <span class="vis-ui-btn">Add to Chrome</span>
+                <div class="vis-folder-tree">
+                  <span class="vis-folder-name">Chrome Web Store</span>
+                  <span class="vis-manifest">Carrot on Cloud v1.2.2</span>
+                </div>
               </div>
             </div>
           </li>
@@ -250,64 +237,6 @@
             <div class="step-index" aria-hidden="true">
               <span class="step-num">2</span>
               <span class="step-prob">B <span class="cell-ac">+</span></span>
-            </div>
-            <div class="step-body">
-              <h3>Open the extensions page</h3>
-              <p>Copy this, then paste it into Chrome's address bar:</p>
-              <div class="copy-row">
-                <code class="copy-target" id="chrome-extensions-url">chrome://extensions</code>
-                <button type="button" class="btn-secondary js-copy-btn" data-copy-target="#chrome-extensions-url" aria-label="Copy chrome://extensions">Copy</button>
-              </div>
-            </div>
-            <div class="step-visual" aria-hidden="true">
-              <div class="vis-box vis-urlbar">
-                <span class="vis-lock">URL</span>
-                <span class="vis-address">chrome://extensions</span>
-              </div>
-            </div>
-          </li>
-
-          <li class="install-step">
-            <div class="step-index" aria-hidden="true">
-              <span class="step-num">3</span>
-              <span class="step-prob">C <span class="cell-ac">+</span></span>
-            </div>
-            <div class="step-body">
-              <h3>Turn on Developer mode</h3>
-              <p>The switch is at the top right.</p>
-            </div>
-            <div class="step-visual" aria-hidden="true">
-              <div class="vis-box vis-devmode">
-                <span class="vis-label">Developer mode</span>
-                <span class="vis-switch"><span class="vis-knob"></span></span>
-              </div>
-            </div>
-          </li>
-
-          <li class="install-step">
-            <div class="step-index" aria-hidden="true">
-              <span class="step-num">4</span>
-              <span class="step-prob">D <span class="cell-ac">+</span></span>
-            </div>
-            <div class="step-body">
-              <h3>Load the folder</h3>
-              <p>Click Load unpacked and choose the folder that directly contains <code>manifest.json</code>.</p>
-            </div>
-            <div class="step-visual" aria-hidden="true">
-              <div class="vis-box vis-load">
-                <span class="vis-ui-btn">Load unpacked</span>
-                <div class="vis-folder-tree">
-                  <span class="vis-folder-name">carrot-on-cloud-extension/</span>
-                  <span class="vis-manifest">manifest.json</span>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="install-step">
-            <div class="step-index" aria-hidden="true">
-              <span class="step-num">5</span>
-              <span class="step-prob">E <span class="cell-ac">+</span></span>
             </div>
             <div class="step-body">
               <h3>Open a standings page</h3>
@@ -342,14 +271,6 @@
         <h2 id="faq-heading">Troubleshooting</h2>
         <div class="faq-list">
           <details>
-            <summary>Chrome says the manifest file is missing</summary>
-            <p>You chose a folder that contains another folder. Open the unzipped folder and choose the one that has <code>manifest.json</code> directly inside it.</p>
-          </details>
-          <details>
-            <summary>Chrome shows a warning about developer mode extensions</summary>
-            <p>This is expected for unpacked extensions. The source code is public on <a class="text-link" href="https://github.com/algoAkshay/Carrot-on-Cloud" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
-          </details>
-          <details>
             <summary>I don't see the new columns</summary>
             <p>The extension runs only on <code>https://codeforces.com/contest/&lt;id&gt;/standings</code> pages (not gym, group, or www pages). Reload the page after installing.</p>
           </details>
@@ -363,7 +284,11 @@
           </details>
           <details>
             <summary>How do I update?</summary>
-            <p>Download the .zip again, replace the old folder, then click the reload icon on the extension's card in <code>chrome://extensions</code>.</p>
+            <p>Chrome updates Chrome Web Store extensions automatically. You can also inspect or update installed extensions at <code>chrome://extensions</code>.</p>
+          </details>
+          <details>
+            <summary>Can I install manually from GitHub instead?</summary>
+            <p>Yes. Download <a class="text-link js-download-link" href="https://github.com/algoAkshay/Carrot-on-Cloud/releases/latest/download/carrot-on-cloud-extension.zip">carrot-on-cloud-extension.zip (v1.2.2)</a>, unzip it, open <code>chrome://extensions</code>, enable Developer mode, click Load unpacked, and select the folder containing <code>manifest.json</code>. Source code is on <a class="text-link" href="https://github.com/algoAkshay/Carrot-on-Cloud" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
           </details>
         </div>
       </div>

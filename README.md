@@ -12,16 +12,18 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000/`.
 
-## Updating the Download URL
+## Updating the Install & Download URLs
 
-All download buttons and links read from the single `DOWNLOAD_URL` constant at the top of `script.js`:
+Install buttons link to `CHROME_WEB_STORE_URL` and manual fallback links read from `DOWNLOAD_URL` at the top of `script.js`:
 
 ```js
+const CHROME_WEB_STORE_URL =
+  "https://chromewebstore.google.com/detail/carrot-on-cloud/glkembmpddpfbaologfmlbkebjcnakmf";
 const DOWNLOAD_URL =
   "https://github.com/algoAkshay/Carrot-on-Cloud/releases/latest/download/carrot-on-cloud-extension.zip";
 ```
 
-Update that constant in `script.js` to point to a different release archive.
+Update those constants in `script.js` to point to a different store listing or release archive.
 
 ## Deploy on Cloudflare Pages
 
